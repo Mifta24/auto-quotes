@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "There are more people who wish to be loved than there are who are willing to love."  
-> — **Nicolas Chamfort**
+> "The obstacle in the path becomes the path."  
+> — **Ryan Holiday**
 
 ---
 

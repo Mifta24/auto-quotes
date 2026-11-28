@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "What's right is what's left if you do everything else wrong."  
-> — **Robin Williams**
+> "The obstacle in the path becomes the path."  
+> — **Ryan Holiday**
 
 ---
 
