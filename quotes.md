@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The obstacle in the path becomes the path."  
-> — **Ryan Holiday**
+> "The only way to entertain some folks is to listen to them."  
+> — **David Brinkley**
 
 ---
 
