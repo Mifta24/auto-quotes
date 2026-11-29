@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "You can do nothing to change the past, and the future will never come exactly as you plan or hope for."  
-> — **Dan Millman**
+> "Nothing is really work unless you would rather be doing something else."  
+> — **James Matthew Barrie**
 
 ---
 
