@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "The obstacle in the path becomes the path."  
-> — **Ryan Holiday**
+> "You can do nothing to change the past, and the future will never come exactly as you plan or hope for."  
+> — **Dan Millman**
 
 ---
 
-_Last updated: 28 November 2026 ⏳_
+_Last updated: 29 November 2026 ⏳_
