@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Through discipline comes freedom."  
-> — **Aristotle**
+> "If you do what you've always done, you'll get what you've always gotten."  
+> — **Tony Robbins**
 
 ---
 
