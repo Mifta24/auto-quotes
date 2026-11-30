@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "If you're brave enough to say goodbye, life will reward you with a new hello."  
-> — **Paulo Coelho**
+> "You don't need anybody to tell you who you are or what you are. You are what you are!"  
+> — **John Lennon**
 
 ---
 

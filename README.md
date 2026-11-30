@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Sometimes success isn't about making the right decision, it's more about making some decision."  
-> — **Robin Sharma**
+> "You don't need anybody to tell you who you are or what you are. You are what you are!"  
+> — **John Lennon**
 
 ---
 
