@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "If you do what you've always done, you'll get what you've always gotten."  
-> — **Tony Robbins**
+> "Sometimes success isn't about making the right decision, it's more about making some decision."  
+> — **Robin Sharma**
 
 ---
 
-_Last updated: 29 November 2026 ⏳_
+_Last updated: 30 November 2026 ⏳_
