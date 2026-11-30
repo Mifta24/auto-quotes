@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Sometimes success isn't about making the right decision, it's more about making some decision."  
-> — **Robin Sharma**
+> "If you're brave enough to say goodbye, life will reward you with a new hello."  
+> — **Paulo Coelho**
 
 ---
 
