@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "You don't need anybody to tell you who you are or what you are. You are what you are!"  
-> — **John Lennon**
+> "Wise men speak because they have something to say; Fools because they have to say something."  
+> — **Plato**
 
 ---
 
