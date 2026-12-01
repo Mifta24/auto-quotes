@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "You don't need anybody to tell you who you are or what you are. You are what you are!"  
-> — **John Lennon**
+> "You play the hand you're dealt. I think the game's worthwhile."  
+> — **Christopher Reeve**
 
 ---
 
-_Last updated: 30 November 2026 ⏳_
+_Last updated: 01 December 2026 ⏳_
