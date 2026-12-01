@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "You play the hand you're dealt. I think the game's worthwhile."  
-> — **Christopher Reeve**
+> "Never say never, because limits, like fears, are often just an illusion."  
+> — **Michael Jordan**
 
 ---
 
