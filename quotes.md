@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The happiest people in the world are those who feel absolutely terrific about themselves."  
-> — **Brian Tracy**
+> "Don't listen to the person who has the answers; listen to the person who has the questions."  
+> — **Albert Einstein**
 
 ---
 
