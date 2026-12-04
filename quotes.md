@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Don't listen to the person who has the answers; listen to the person who has the questions."  
-> — **Albert Einstein**
+> "Time is more valuable than money. You can get more money, but you cannot get more time."  
+> — **Jim Rohn**
 
 ---
 
-_Last updated: 03 December 2026 ⏳_
+_Last updated: 04 December 2026 ⏳_

@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "The happiest people in the world are those who feel absolutely terrific about themselves."  
-> — **Brian Tracy**
+> "Time is more valuable than money. You can get more money, but you cannot get more time."  
+> — **Jim Rohn**
 
 ---
 
-_Last updated: 03 December 2026 ⏳_
+_Last updated: 04 December 2026 ⏳_
