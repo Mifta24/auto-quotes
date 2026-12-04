@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Why live an ordinary life, when you can live an extraordinary one."  
-> — **Tony Robbins**
+> "Every moment is a fresh beginning."  
+> — **T.S. Eliot**
 
 ---
 
