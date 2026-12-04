@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Time is more valuable than money. You can get more money, but you cannot get more time."  
-> — **Jim Rohn**
+> "Why live an ordinary life, when you can live an extraordinary one."  
+> — **Tony Robbins**
 
 ---
 
