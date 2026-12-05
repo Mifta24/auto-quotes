@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Nothing endures but change."  
-> — **Heraclitus**
+> "Things do not have meaning. We assign meaning to everything."  
+> — **Tony Robbins**
 
 ---
 
