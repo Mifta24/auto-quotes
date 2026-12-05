@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Those who know, do. Those that understand, teach."  
-> — **Aristotle**
+> "A warrior does not give up what he loves, he finds the love in what he does."  
+> — **Dan Millman**
 
 ---
 
