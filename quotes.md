@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Every moment is a fresh beginning."  
-> — **T.S. Eliot**
+> "Nothing endures but change."  
+> — **Heraclitus**
 
 ---
 
-_Last updated: 04 December 2026 ⏳_
+_Last updated: 05 December 2026 ⏳_

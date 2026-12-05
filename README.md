@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Why live an ordinary life, when you can live an extraordinary one."  
-> — **Tony Robbins**
+> "Nothing endures but change."  
+> — **Heraclitus**
 
 ---
 
-_Last updated: 04 December 2026 ⏳_
+_Last updated: 05 December 2026 ⏳_
