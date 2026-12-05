@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Choose to be optimistic, it feels better."  
-> — **Dalai Lama**
+> "Those who know, do. Those that understand, teach."  
+> — **Aristotle**
 
 ---
 
