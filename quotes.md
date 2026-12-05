@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Things do not have meaning. We assign meaning to everything."  
-> — **Tony Robbins**
+> "An inventor is a man who asks Why? of the universe and lets nothing stand between the answer and his mind."  
+> — **Ayn Rand**
 
 ---
 
