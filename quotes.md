@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Don't seek, don't search, don't ask, don't knock, don't demand - relax."  
-> — **Osho**
+> "The day is for honest men, the night for thieves."  
+> — **Euripides**
 
 ---
 
