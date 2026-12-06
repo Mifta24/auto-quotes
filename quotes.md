@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The day is for honest men, the night for thieves."  
-> — **Euripides**
+> "Light a candle instead of cursing the darkness."  
+> — **Eleanor Roosevelt**
 
 ---
 
