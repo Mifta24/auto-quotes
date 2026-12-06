@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Those who know, do. Those that understand, teach."  
-> — **Aristotle**
+> "Don't seek, don't search, don't ask, don't knock, don't demand - relax."  
+> — **Osho**
 
 ---
 
-_Last updated: 05 December 2026 ⏳_
+_Last updated: 06 December 2026 ⏳_
