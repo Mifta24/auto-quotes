@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "It's your road, and yours alone, others may walk it with you, but no one can walk it for you."  
-> — **Rumi**
+> "Death is not sad; the sad thing is that most people don't really live at all."  
+> — **Dan Millman**
 
 ---
 
