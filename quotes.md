@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Let us rather run the risk of wearing out than rusting out."  
-> — **Theodore Roosevelt**
+> "A liar knows that he is a liar, but one who speaks mere portions of truth in order to deceive is a craftsman of destruction."  
+> — **Criss Jami**
 
 ---
 
