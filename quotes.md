@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Death is not sad; the sad thing is that most people don't really live at all."  
-> — **Dan Millman**
+> "Let us rather run the risk of wearing out than rusting out."  
+> — **Theodore Roosevelt**
 
 ---
 
