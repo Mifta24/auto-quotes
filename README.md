@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Don't seek, don't search, don't ask, don't knock, don't demand - relax."  
-> — **Osho**
+> "It's your road, and yours alone, others may walk it with you, but no one can walk it for you."  
+> — **Rumi**
 
 ---
 
-_Last updated: 06 December 2026 ⏳_
+_Last updated: 07 December 2026 ⏳_
