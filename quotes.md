@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The truth is heavy, therefore few care to carry it."  
-> — **Winston Churchill**
+> "Enjoy when you can, and endure when you must."  
+> — **Johann Wolfgang von Goethe**
 
 ---
 
