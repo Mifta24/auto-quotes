@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The truth is heavy, therefore few care to carry it."  
-> — **Winston Churchill**
+> "Many of life's failures are people who did not realize how close they were to success when they gave up."  
+> — **Thomas Edison**
 
 ---
 

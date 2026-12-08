@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Enjoy when you can, and endure when you must."  
-> — **Johann Wolfgang von Goethe**
+> "Many of life's failures are people who did not realize how close they were to success when they gave up."  
+> — **Thomas Edison**
 
 ---
 
