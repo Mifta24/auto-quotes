@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "A liar knows that he is a liar, but one who speaks mere portions of truth in order to deceive is a craftsman of destruction."  
-> — **Criss Jami**
+> "The truth is heavy, therefore few care to carry it."  
+> — **Winston Churchill**
 
 ---
 
-_Last updated: 07 December 2026 ⏳_
+_Last updated: 08 December 2026 ⏳_

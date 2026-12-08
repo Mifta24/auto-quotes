@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Let us rather run the risk of wearing out than rusting out."  
-> — **Theodore Roosevelt**
+> "The truth is heavy, therefore few care to carry it."  
+> — **Winston Churchill**
 
 ---
 
-_Last updated: 07 December 2026 ⏳_
+_Last updated: 08 December 2026 ⏳_
