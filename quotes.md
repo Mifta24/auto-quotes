@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Never do things others can do and will do if there are things others cannot do or will not do."  
-> — **Amelia Earhart**
+> "You don't get in life what you want; you get in life what you are."  
+> — **Les Brown**
 
 ---
 
