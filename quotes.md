@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Make each day a new horizon."  
-> — **Christopher McCandless**
+> "Wrong turns are as important as right turns. More important, sometimes."  
+> — **Richard Bach**
 
 ---
 
