@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Failure is a prerequisite for great success. If you want success faster, double your rate of failure."  
-> — **Brian Tracy**
+> "It's much better to do good in a way that no one knows anything about it."  
+> — **Leo Tolstoy**
 
 ---
 
