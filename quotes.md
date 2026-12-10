@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "You don't get in life what you want; you get in life what you are."  
-> — **Les Brown**
+> "Failure is a prerequisite for great success. If you want success faster, double your rate of failure."  
+> — **Brian Tracy**
 
 ---
 
-_Last updated: 09 December 2026 ⏳_
+_Last updated: 10 December 2026 ⏳_
