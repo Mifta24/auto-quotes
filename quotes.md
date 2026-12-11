@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Wrong turns are as important as right turns. More important, sometimes."  
-> — **Richard Bach**
+> "Appear weak when you are strong, and strong when you are weak."  
+> — **Sun Tzu**
 
 ---
 
-_Last updated: 10 December 2026 ⏳_
+_Last updated: 11 December 2026 ⏳_
