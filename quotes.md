@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Appear weak when you are strong, and strong when you are weak."  
-> — **Sun Tzu**
+> "Courage is almost a contradiction in terms. It means a strong desire to live taking the form of a readiness to die."  
+> — **Gilbert Chesterton**
 
 ---
 
