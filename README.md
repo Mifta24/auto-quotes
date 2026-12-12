@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Appear weak when you are strong, and strong when you are weak."  
-> — **Sun Tzu**
+> "When you consider things like the stars, our affairs don't seem to matter very much, do they?"  
+> — **Virginia Woolf**
 
 ---
 
-_Last updated: 11 December 2026 ⏳_
+_Last updated: 12 December 2026 ⏳_
