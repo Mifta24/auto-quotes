@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Against the assault of laughter nothing can stand."  
-> — **Mark Twain**
+> "Faithless is he that says farewell when the road darkens."  
+> — **J.R.R. Tolkien**
 
 ---
 

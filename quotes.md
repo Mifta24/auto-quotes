@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The people who are most successful are those who are doing what they love."  
-> — **Warren Buffett**
+> "Faithless is he that says farewell when the road darkens."  
+> — **J.R.R. Tolkien**
 
 ---
 
