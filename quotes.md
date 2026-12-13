@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Against the assault of laughter nothing can stand."  
-> — **Mark Twain**
+> "The people who are most successful are those who are doing what they love."  
+> — **Warren Buffett**
 
 ---
 
