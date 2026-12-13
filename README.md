@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "When you consider things like the stars, our affairs don't seem to matter very much, do they?"  
-> — **Virginia Woolf**
+> "Against the assault of laughter nothing can stand."  
+> — **Mark Twain**
 
 ---
 
-_Last updated: 12 December 2026 ⏳_
+_Last updated: 13 December 2026 ⏳_
