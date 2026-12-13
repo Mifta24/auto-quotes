@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Faithless is he that says farewell when the road darkens."  
-> — **J.R.R. Tolkien**
+> "Nothing will work unless you do."  
+> — **Maya Angelou**
 
 ---
 
