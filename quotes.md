@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Do not be so open-minded that your brains fall out."  
-> — **Gilbert Chesterton**
+> "I admire those who do good and expect nothing in return."  
+> — **Roy T. Bennett**
 
 ---
 
