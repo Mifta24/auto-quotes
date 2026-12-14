@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Faithless is he that says farewell when the road darkens."  
-> — **J.R.R. Tolkien**
+> "Do not be so open-minded that your brains fall out."  
+> — **Gilbert Chesterton**
 
 ---
 
-_Last updated: 13 December 2026 ⏳_
+_Last updated: 14 December 2026 ⏳_
