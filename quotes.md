@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "One always begins to forgive a place as soon as it's left behind."  
-> — **Charles Dickens**
+> "You can't have anything worthwhile without difficulties."  
+> — **Harry S. Truman**
 
 ---
 
