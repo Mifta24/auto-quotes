@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Do not be so open-minded that your brains fall out."  
-> — **Gilbert Chesterton**
+> "One always begins to forgive a place as soon as it's left behind."  
+> — **Charles Dickens**
 
 ---
 
-_Last updated: 14 December 2026 ⏳_
+_Last updated: 15 December 2026 ⏳_
