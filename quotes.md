@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "When people are free to do as they please, they usually imitate each other."  
-> — **Eric Hoffer**
+> "When you move beyond your fear, you feel free."  
+> — **Spencer Johnson**
 
 ---
 
