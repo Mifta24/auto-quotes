@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "It is not as important how we start, but how we finish."  
-> — **Joyce Meyer**
+> "When people are free to do as they please, they usually imitate each other."  
+> — **Eric Hoffer**
 
 ---
 
