@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "It's good to learn from your mistakes. It's better to learn from other people's mistakes."  
-> — **Warren Buffett**
+> "Even a hare will bite when it is cornered."  
+> — **Chinese Proverb**
 
 ---
 
