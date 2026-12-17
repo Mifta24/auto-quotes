@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Even a hare will bite when it is cornered."  
-> — **Chinese Proverb**
+> "Kind words can be short and easy to speak, but their echoes are truly endless."  
+> — **Mother Teresa**
 
 ---
 
