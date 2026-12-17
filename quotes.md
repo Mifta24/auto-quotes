@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The people who succeed are irrationally passionate about something."  
-> — **Naval Ravikant**
+> "If life were predictable it would cease to be life, and be without flavor."  
+> — **Eleanor Roosevelt**
 
 ---
 
