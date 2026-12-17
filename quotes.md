@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Leave the beaten track behind occasionally and dive into the woods. Every time you do you will be certain to find something you have never seen before."  
-> — **Alexander Graham Bell**
+> "It's good to learn from your mistakes. It's better to learn from other people's mistakes."  
+> — **Warren Buffett**
 
 ---
 
