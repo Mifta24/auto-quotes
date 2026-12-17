@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The sweetest pleasure arises from difficulties overcome."  
-> — **Publilius Syrus**
+> "To avoid criticism, do nothing, say nothing, and be nothing."  
+> — **Elbert Hubbard**
 
 ---
 
