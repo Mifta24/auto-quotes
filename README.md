@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "When people are free to do as they please, they usually imitate each other."  
-> — **Eric Hoffer**
+> "The sweetest pleasure arises from difficulties overcome."  
+> — **Publilius Syrus**
 
 ---
 
-_Last updated: 16 December 2026 ⏳_
+_Last updated: 17 December 2026 ⏳_

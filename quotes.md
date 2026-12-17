@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "When you move beyond your fear, you feel free."  
-> — **Spencer Johnson**
+> "The sweetest pleasure arises from difficulties overcome."  
+> — **Publilius Syrus**
 
 ---
 
-_Last updated: 16 December 2026 ⏳_
+_Last updated: 17 December 2026 ⏳_
