@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Even a hare will bite when it is cornered."  
-> — **Chinese Proverb**
+> "The people who succeed are irrationally passionate about something."  
+> — **Naval Ravikant**
 
 ---
 

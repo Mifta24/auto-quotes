@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Kind words can be short and easy to speak, but their echoes are truly endless."  
-> — **Mother Teresa**
+> "The people who succeed are irrationally passionate about something."  
+> — **Naval Ravikant**
 
 ---
 
