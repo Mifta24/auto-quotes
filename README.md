@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "When things go wrong, don't go with them."  
-> — **Elvis Presley**
+> "Art is the signature of civilizations."  
+> — **Beverly Sills**
 
 ---
 
