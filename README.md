@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "The people who succeed are irrationally passionate about something."  
-> — **Naval Ravikant**
+> "I love fools' experiments. I am always making them."  
+> — **Charles Darwin**
 
 ---
 
-_Last updated: 17 December 2026 ⏳_
+_Last updated: 18 December 2026 ⏳_
