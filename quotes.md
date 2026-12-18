@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "I love fools' experiments. I am always making them."  
-> — **Charles Darwin**
+> "You are what you do, not what you say you'll do."  
+> — **Carl Jung**
 
 ---
 
