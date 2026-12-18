@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "When things go wrong, don't go with them."  
-> — **Elvis Presley**
+> "Being spiritual has nothing to do with what you believe and everything to do with your state of consciousness."  
+> — **Eckhart Tolle**
 
 ---
 
