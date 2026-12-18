@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Art is the signature of civilizations."  
-> — **Beverly Sills**
+> "Keep your eyes on the goal, and just keep taking the next step towards completing it."  
+> — **John Carmack**
 
 ---
 
