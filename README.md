@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "I love fools' experiments. I am always making them."  
-> — **Charles Darwin**
+> "When things go wrong, don't go with them."  
+> — **Elvis Presley**
 
 ---
 
