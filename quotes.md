@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "You are what you do, not what you say you'll do."  
-> — **Carl Jung**
+> "Only one thing is ever guaranteed, that is that you will definitely not achieve the goal if you don't take the shot."  
+> — **Wayne Gretzky**
 
 ---
 
