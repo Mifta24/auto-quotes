@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "There is no fear for one whose mind is not filled with desires."  
-> — **Buddha**
+> "Always render more and better service than is expected of you, no matter what your task may be."  
+> — **Og Mandino**
 
 ---
 
