@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "It is under the greatest adversity that there exists the greatest potential for doing good, both for oneself and others."  
-> — **Dalai Lama**
+> "Learn to enjoy every minute of your life. Be happy now. Don't wait for something outside of yourself to make you happy in the future."  
+> — **Earl Nightingale**
 
 ---
 
