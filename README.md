@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Always render more and better service than is expected of you, no matter what your task may be."  
-> — **Og Mandino**
+> "It is under the greatest adversity that there exists the greatest potential for doing good, both for oneself and others."  
+> — **Dalai Lama**
 
 ---
 
