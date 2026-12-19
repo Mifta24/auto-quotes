@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "There is no fear for one whose mind is not filled with desires."  
-> — **Buddha**
+> "Every time we liberate a woman, we liberate a man."  
+> — **Margaret Mead**
 
 ---
 
