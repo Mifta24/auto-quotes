@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Art is the signature of civilizations."  
-> — **Beverly Sills**
+> "There is no fear for one whose mind is not filled with desires."  
+> — **Buddha**
 
 ---
 
-_Last updated: 18 December 2026 ⏳_
+_Last updated: 19 December 2026 ⏳_
