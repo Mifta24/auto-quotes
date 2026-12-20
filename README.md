@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The outer conditions of a person's life will always be found to reflect their inner beliefs."  
-> — **James Allen**
+> "Inner peace is when you realize that, in the end, nothing matters."  
+> — **Maxime Lagace**
 
 ---
 
