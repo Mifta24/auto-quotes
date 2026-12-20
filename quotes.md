@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Life would be tragic if it weren't funny."  
-> — **Stephen Hawking**
+> "By words the mind is winged."  
+> — **Aristophanes**
 
 ---
 
-_Last updated: 19 December 2026 ⏳_
+_Last updated: 20 December 2026 ⏳_

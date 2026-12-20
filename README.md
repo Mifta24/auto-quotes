@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Learn to enjoy every minute of your life. Be happy now. Don't wait for something outside of yourself to make you happy in the future."  
-> — **Earl Nightingale**
+> "By words the mind is winged."  
+> — **Aristophanes**
 
 ---
 
-_Last updated: 19 December 2026 ⏳_
+_Last updated: 20 December 2026 ⏳_
