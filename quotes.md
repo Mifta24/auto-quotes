@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Inner peace is when you realize that, in the end, nothing matters."  
-> — **Maxime Lagace**
+> "Don't ever save anything for a special occasion. Being alive is the special occasion."  
+> — **Mary Engelbreit**
 
 ---
 
