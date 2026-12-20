@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The outer conditions of a person's life will always be found to reflect their inner beliefs."  
-> — **James Allen**
+> "You can do two things at once, but you can't focus effectively on two things at once."  
+> — **Gary Keller**
 
 ---
 
