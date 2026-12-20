@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "By words the mind is winged."  
-> — **Aristophanes**
+> "Freeing oneself from words is liberation."  
+> — **Bodhidharma**
 
 ---
 
