@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "There are no second chances in life, except to feel remorse."  
-> — **Carlos Ruiz Zafon**
+> "The outer conditions of a person's life will always be found to reflect their inner beliefs."  
+> — **James Allen**
 
 ---
 

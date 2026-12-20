@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "It doesn't matter if the glass is half empty or half full. Be grateful you have a glass - you're the only person that can decide what's in it."  
-> — **Gurbaksh Chahal**
+> "The outer conditions of a person's life will always be found to reflect their inner beliefs."  
+> — **James Allen**
 
 ---
 
