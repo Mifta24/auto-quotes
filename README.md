@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "By words the mind is winged."  
-> — **Aristophanes**
+> "There are no second chances in life, except to feel remorse."  
+> — **Carlos Ruiz Zafon**
 
 ---
 

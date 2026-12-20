@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Freeing oneself from words is liberation."  
-> — **Bodhidharma**
+> "There are no second chances in life, except to feel remorse."  
+> — **Carlos Ruiz Zafon**
 
 ---
 
