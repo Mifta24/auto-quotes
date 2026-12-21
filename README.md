@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Be the change that you want to see in the world."  
-> — **Mahatma Gandhi**
+> "As you grow older you will discover that you have two hands. One for helping yourself, the other for helping others."  
+> — **Audrey Hepburn**
 
 ---
 
