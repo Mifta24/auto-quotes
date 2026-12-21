@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Life is love and love is life."  
-> — **Elvis Presley**
+> "Reality is nothing but a collective hunch."  
+> — **Lily Tomlin**
 
 ---
 
