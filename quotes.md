@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "As you grow older you will discover that you have two hands. One for helping yourself, the other for helping others."  
-> — **Audrey Hepburn**
+> "Life is love and love is life."  
+> — **Elvis Presley**
 
 ---
 
