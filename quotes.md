@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Be the change that you want to see in the world."  
-> — **Mahatma Gandhi**
+> "If you truly expect something to be difficult, it will be."  
+> — **Peter A. Cohen**
 
 ---
 
