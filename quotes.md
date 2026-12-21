@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Reality is nothing but a collective hunch."  
-> — **Lily Tomlin**
+> "The desire for more positive experience is itself a negative experience."  
+> — **Mark Manson**
 
 ---
 
