@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Don't ever save anything for a special occasion. Being alive is the special occasion."  
-> — **Mary Engelbreit**
+> "Be the change that you want to see in the world."  
+> — **Mahatma Gandhi**
 
 ---
 
-_Last updated: 20 December 2026 ⏳_
+_Last updated: 21 December 2026 ⏳_

@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Inner peace is when you realize that, in the end, nothing matters."  
-> — **Maxime Lagace**
+> "Be the change that you want to see in the world."  
+> — **Mahatma Gandhi**
 
 ---
 
-_Last updated: 20 December 2026 ⏳_
+_Last updated: 21 December 2026 ⏳_
