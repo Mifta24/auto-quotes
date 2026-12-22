@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Anyone who stops learning is old, whether at twenty or eighty. Anyone who keeps learning stays young."  
-> — **Henry Ford**
+> "People who say it cannot be done should not interrupt those who are doing it."  
+> — **George Bernard Shaw**
 
 ---
 
