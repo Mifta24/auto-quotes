@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "A path is made by walking on it."  
-> — **Zhuangzi**
+> "The clock indicates the moment...but what does eternity indicate?"  
+> — **Walt Whitman**
 
 ---
 
