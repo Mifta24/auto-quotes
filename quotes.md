@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Just trust that everything is unfolding the way it is supposed to. Don't resist... Great things are waiting for you around the corner."  
-> — **Sonia Ricotti**
+> "Incredible change happens in your life when you decide to take control of what you do have power over instead of craving control over what you don't."  
+> — **Steve Maraboli**
 
 ---
 
