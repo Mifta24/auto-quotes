@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "A path is made by walking on it."  
-> — **Zhuangzi**
+> "Think progress, not perfection."  
+> — **Ryan Holiday**
 
 ---
 
-_Last updated: 22 December 2026 ⏳_
+_Last updated: 23 December 2026 ⏳_

@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "The clock indicates the moment...but what does eternity indicate?"  
-> — **Walt Whitman**
+> "Think progress, not perfection."  
+> — **Ryan Holiday**
 
 ---
 
-_Last updated: 22 December 2026 ⏳_
+_Last updated: 23 December 2026 ⏳_
