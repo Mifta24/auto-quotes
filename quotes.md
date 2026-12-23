@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Ancient Rule of Twenty-one: if you do anything for twenty-one days in a row, it will be installed as a habit."  
-> — **Robin Sharma**
+> "Just trust that everything is unfolding the way it is supposed to. Don't resist... Great things are waiting for you around the corner."  
+> — **Sonia Ricotti**
 
 ---
 
