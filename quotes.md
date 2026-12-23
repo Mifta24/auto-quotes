@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Think progress, not perfection."  
-> — **Ryan Holiday**
+> "Ancient Rule of Twenty-one: if you do anything for twenty-one days in a row, it will be installed as a habit."  
+> — **Robin Sharma**
 
 ---
 
