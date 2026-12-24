@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The more you give, the more comes back to you."  
-> — **Napoleon Hill**
+> "The biggest adventure you can ever take is to live the life of your dreams."  
+> — **Oprah Winfrey**
 
 ---
 
