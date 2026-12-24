@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Because a thing seems difficult for you, do not think it impossible."  
-> — **Marcus Aurelius**
+> "It's easy to be a critic, but being a doer requires effort, risk, and change."  
+> — **Wayne Dyer**
 
 ---
 
