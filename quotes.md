@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The biggest adventure you can ever take is to live the life of your dreams."  
-> — **Oprah Winfrey**
+> "Because a thing seems difficult for you, do not think it impossible."  
+> — **Marcus Aurelius**
 
 ---
 

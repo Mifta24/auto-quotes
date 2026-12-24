@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The more you give, the more comes back to you."  
-> — **Napoleon Hill**
+> "Because a thing seems difficult for you, do not think it impossible."  
+> — **Marcus Aurelius**
 
 ---
 
