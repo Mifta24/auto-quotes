@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Incredible change happens in your life when you decide to take control of what you do have power over instead of craving control over what you don't."  
-> — **Steve Maraboli**
+> "The more you give, the more comes back to you."  
+> — **Napoleon Hill**
 
 ---
 
-_Last updated: 23 December 2026 ⏳_
+_Last updated: 24 December 2026 ⏳_

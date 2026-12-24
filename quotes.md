@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Any fool can turn a blind eye but who knows what the ostrich sees in the sand."  
-> — **Samuel Beckett**
+> "The more you give, the more comes back to you."  
+> — **Napoleon Hill**
 
 ---
 
-_Last updated: 23 December 2026 ⏳_
+_Last updated: 24 December 2026 ⏳_
