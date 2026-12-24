@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Not how long, but how well you have lived is the main thing."  
-> — **Seneca**
+> "I'm not afraid of death, but I'm in no hurry to die."  
+> — **Stephen Hawking**
 
 ---
 
