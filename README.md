@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Because a thing seems difficult for you, do not think it impossible."  
-> — **Marcus Aurelius**
+> "Not how long, but how well you have lived is the main thing."  
+> — **Seneca**
 
 ---
 

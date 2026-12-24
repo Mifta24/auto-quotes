@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "It's easy to be a critic, but being a doer requires effort, risk, and change."  
-> — **Wayne Dyer**
+> "Not how long, but how well you have lived is the main thing."  
+> — **Seneca**
 
 ---
 
