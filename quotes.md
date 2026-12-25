@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Time heals what reason cannot."  
-> — **Seneca**
+> "You get in life what you have the courage to ask for."  
+> — **Oprah Winfrey**
 
 ---
 

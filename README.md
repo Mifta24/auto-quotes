@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Everybody's life is either rewarding or an example."  
-> — **Tony Robbins**
+> "You get in life what you have the courage to ask for."  
+> — **Oprah Winfrey**
 
 ---
 
