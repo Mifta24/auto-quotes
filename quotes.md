@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "I'm not afraid of death, but I'm in no hurry to die."  
-> — **Stephen Hawking**
+> "Everybody's life is either rewarding or an example."  
+> — **Tony Robbins**
 
 ---
 
-_Last updated: 24 December 2026 ⏳_
+_Last updated: 25 December 2026 ⏳_
