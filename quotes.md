@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "In a world of distraction, focusing is a superpower."  
-> — **Ryan Holiday**
+> "Stop comparing yourself to others and focus on your own improvement."  
+> — **Lolly Daskal**
 
 ---
 
