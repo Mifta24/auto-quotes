@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Everybody's life is either rewarding or an example."  
-> — **Tony Robbins**
+> "Time heals what reason cannot."  
+> — **Seneca**
 
 ---
 
