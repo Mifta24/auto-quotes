@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "You get in life what you have the courage to ask for."  
-> — **Oprah Winfrey**
+> "In a world of distraction, focusing is a superpower."  
+> — **Ryan Holiday**
 
 ---
 

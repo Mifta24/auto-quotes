@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "With self-discipline, almost anything is possible."  
-> — **Theodore Roosevelt**
+> "In a world of distraction, focusing is a superpower."  
+> — **Ryan Holiday**
 
 ---
 
