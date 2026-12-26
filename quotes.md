@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Stop comparing yourself to others and focus on your own improvement."  
-> — **Lolly Daskal**
+> "The more you take responsibility for your past and present, the more you are able to create the future you seek."  
+> — **Celestine Chua**
 
 ---
 
-_Last updated: 25 December 2026 ⏳_
+_Last updated: 26 December 2026 ⏳_
