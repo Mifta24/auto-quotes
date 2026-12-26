@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The more you take responsibility for your past and present, the more you are able to create the future you seek."  
-> — **Celestine Chua**
+> "Walking with a friend in the dark is better than walking alone in the light."  
+> — **Helen Keller**
 
 ---
 
