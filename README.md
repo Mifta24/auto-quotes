@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "No tree, it is said, can grow to heaven unless its roots reach down to hell."  
-> — **Carl Jung**
+> "Curiosity is the most powerful thing you own. Imagination is a force that can actually manifest a reality."  
+> — **James Cameron**
 
 ---
 

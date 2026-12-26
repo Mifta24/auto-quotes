@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Without struggle, no progress and no result. Every breaking of habit produces a change in the machine."  
-> — **G.I. Gurdjieff**
+> "Curiosity is the most powerful thing you own. Imagination is a force that can actually manifest a reality."  
+> — **James Cameron**
 
 ---
 
