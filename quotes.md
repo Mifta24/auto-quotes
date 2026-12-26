@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Contemplation often makes life miserable.  We should act more, think less, and stop watching ourselves live."  
-> — **Nicolas Chamfort**
+> "No tree, it is said, can grow to heaven unless its roots reach down to hell."  
+> — **Carl Jung**
 
 ---
 
