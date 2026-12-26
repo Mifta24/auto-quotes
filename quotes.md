@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Curiosity is the most powerful thing you own. Imagination is a force that can actually manifest a reality."  
-> — **James Cameron**
+> "Don't let the noise of others opinions drown out your inner voice."  
+> — **Steve Jobs**
 
 ---
 
