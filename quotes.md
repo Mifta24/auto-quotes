@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Two roads diverged in a wood, and I took the one less traveled by, and that has made all the difference."  
-> — **Robert Frost**
+> "Contemplation often makes life miserable.  We should act more, think less, and stop watching ourselves live."  
+> — **Nicolas Chamfort**
 
 ---
 
