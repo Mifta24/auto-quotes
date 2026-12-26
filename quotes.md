@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Walking with a friend in the dark is better than walking alone in the light."  
-> — **Helen Keller**
+> "Two roads diverged in a wood, and I took the one less traveled by, and that has made all the difference."  
+> — **Robert Frost**
 
 ---
 
