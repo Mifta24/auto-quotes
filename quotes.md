@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The people who succeed are irrationally passionate about something."  
-> — **Naval Ravikant**
+> "The secret of change is to focus all your energy not on fighting the old, but on building the new."  
+> — **Dan Millman**
 
 ---
 

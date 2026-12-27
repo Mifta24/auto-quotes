@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Courage is fear that has said its prayers and decided to go forward anyway."  
-> — **Joyce Meyer**
+> "The secret of change is to focus all your energy not on fighting the old, but on building the new."  
+> — **Dan Millman**
 
 ---
 
