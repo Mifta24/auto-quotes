@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The secret of change is to focus all your energy not on fighting the old, but on building the new."  
-> — **Dan Millman**
+> "The smallest act of kindness is worth more than the greatest intention."  
+> — **Kahlil Gibran**
 
 ---
 
