@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Work joyfully and peacefully, knowing that right thoughts and right efforts inevitably bring about right results."  
-> — **James Allen**
+> "If we will be quiet and ready enough, we shall find compensation in every disappointment."  
+> — **Henry David Thoreau**
 
 ---
 
