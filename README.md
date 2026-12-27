@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Curiosity is the most powerful thing you own. Imagination is a force that can actually manifest a reality."  
-> — **James Cameron**
+> "Work joyfully and peacefully, knowing that right thoughts and right efforts inevitably bring about right results."  
+> — **James Allen**
 
 ---
 
-_Last updated: 26 December 2026 ⏳_
+_Last updated: 27 December 2026 ⏳_

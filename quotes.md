@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Don't let the noise of others opinions drown out your inner voice."  
-> — **Steve Jobs**
+> "Work joyfully and peacefully, knowing that right thoughts and right efforts inevitably bring about right results."  
+> — **James Allen**
 
 ---
 
-_Last updated: 26 December 2026 ⏳_
+_Last updated: 27 December 2026 ⏳_
