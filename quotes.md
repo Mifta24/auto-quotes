@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "If we will be quiet and ready enough, we shall find compensation in every disappointment."  
-> — **Henry David Thoreau**
+> "Courage is fear that has said its prayers and decided to go forward anyway."  
+> — **Joyce Meyer**
 
 ---
 

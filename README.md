@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Work joyfully and peacefully, knowing that right thoughts and right efforts inevitably bring about right results."  
-> — **James Allen**
+> "Courage is fear that has said its prayers and decided to go forward anyway."  
+> — **Joyce Meyer**
 
 ---
 
