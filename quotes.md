@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Courage is fear that has said its prayers and decided to go forward anyway."  
-> — **Joyce Meyer**
+> "The people who succeed are irrationally passionate about something."  
+> — **Naval Ravikant**
 
 ---
 
