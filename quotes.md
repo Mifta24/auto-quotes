@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The smallest act of kindness is worth more than the greatest intention."  
-> — **Kahlil Gibran**
+> "Understanding that rests in what it does not understand is the finest."  
+> — **Zhuangzi**
 
 ---
 
