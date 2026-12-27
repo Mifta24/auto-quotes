@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Understanding that rests in what it does not understand is the finest."  
-> — **Zhuangzi**
+> "May you live all the days of your life."  
+> — **Jonathan Swift**
 
 ---
 
