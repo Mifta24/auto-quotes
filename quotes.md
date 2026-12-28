@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "May you live all the days of your life."  
-> — **Jonathan Swift**
+> "I've always tried to go a step past wherever people expected me to end up."  
+> — **Beverly Sills**
 
 ---
 
-_Last updated: 27 December 2026 ⏳_
+_Last updated: 28 December 2026 ⏳_

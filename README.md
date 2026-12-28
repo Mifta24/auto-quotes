@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Understanding that rests in what it does not understand is the finest."  
-> — **Zhuangzi**
+> "I've always tried to go a step past wherever people expected me to end up."  
+> — **Beverly Sills**
 
 ---
 
-_Last updated: 27 December 2026 ⏳_
+_Last updated: 28 December 2026 ⏳_
