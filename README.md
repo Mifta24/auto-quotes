@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "I've always tried to go a step past wherever people expected me to end up."  
-> — **Beverly Sills**
+> "It's your life; you don't need someone's permission to live the life you want. Be brave to live from your heart."  
+> — **Roy T. Bennett**
 
 ---
 

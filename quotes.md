@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The greatest step towards a life of simplicity is to learn to let go."  
-> — **Steve Maraboli**
+> "It's your life; you don't need someone's permission to live the life you want. Be brave to live from your heart."  
+> — **Roy T. Bennett**
 
 ---
 
