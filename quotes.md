@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "I've always tried to go a step past wherever people expected me to end up."  
-> — **Beverly Sills**
+> "The greatest step towards a life of simplicity is to learn to let go."  
+> — **Steve Maraboli**
 
 ---
 
