@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "If we all did the things we are capable of doing, we would literally astound ourselves."  
-> — **Thomas Edison**
+> "We love the things we love for what they are."  
+> — **Robert Frost**
 
 ---
 
