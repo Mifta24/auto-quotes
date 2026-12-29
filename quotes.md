@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "There is no truth. There is only perception."  
-> — **Gustave Flaubert**
+> "Perhaps the most tragic thing about mankind is that we are all dreaming about some magical garden over the horizon, instead of enjoying the roses that are right outside today."  
+> — **Andrew Carnegie**
 
 ---
 
-_Last updated: 28 December 2026 ⏳_
+_Last updated: 29 December 2026 ⏳_
