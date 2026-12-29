@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "If we all did the things we are capable of doing, we would literally astound ourselves."  
-> — **Thomas Edison**
+> "When you know what you want, and you want it bad enough, you will find a way to get it."  
+> — **Jim Rohn**
 
 ---
 

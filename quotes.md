@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "We love the things we love for what they are."  
-> — **Robert Frost**
+> "When you know what you want, and you want it bad enough, you will find a way to get it."  
+> — **Jim Rohn**
 
 ---
 
