@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Give more than you think you can, trusting that you are richer than you think."  
-> — **Jon Kabat-Zinn**
+> "First comes the shy wish. Then you must have the heart to have the dream. Then, you work, and work."  
+> — **Estee Lauder**
 
 ---
 
