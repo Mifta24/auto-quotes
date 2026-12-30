@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "First comes the shy wish. Then you must have the heart to have the dream. Then, you work, and work."  
-> — **Estee Lauder**
+> "Try not to become a man of success, but rather try to become a man of value."  
+> — **Albert Einstein**
 
 ---
 
