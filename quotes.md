@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The only problem we really have is we think we're not supposed to have problems! Problems call us to higher level- - face & solve them now!"  
-> — **Tony Robbins**
+> "Life belongs to the living, and he who lives must be prepared for changes."  
+> — **Johann Wolfgang von Goethe**
 
 ---
 
