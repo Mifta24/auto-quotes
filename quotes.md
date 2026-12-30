@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "When you know what you want, and you want it bad enough, you will find a way to get it."  
-> — **Jim Rohn**
+> "Give more than you think you can, trusting that you are richer than you think."  
+> — **Jon Kabat-Zinn**
 
 ---
 
-_Last updated: 29 December 2026 ⏳_
+_Last updated: 30 December 2026 ⏳_
