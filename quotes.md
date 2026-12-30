@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Try not to become a man of success, but rather try to become a man of value."  
-> — **Albert Einstein**
+> "The only problem we really have is we think we're not supposed to have problems! Problems call us to higher level- - face & solve them now!"  
+> — **Tony Robbins**
 
 ---
 
