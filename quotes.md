@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Too many of us are not living our dreams because we are living our fears."  
-> — **Les Brown**
+> "It is the power of the mind to be unconquerable."  
+> — **Seneca**
 
 ---
 
