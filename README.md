@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "The only problem we really have is we think we're not supposed to have problems! Problems call us to higher level- - face & solve them now!"  
-> — **Tony Robbins**
+> "Too many of us are not living our dreams because we are living our fears."  
+> — **Les Brown**
 
 ---
 
-_Last updated: 30 December 2026 ⏳_
+_Last updated: 31 December 2026 ⏳_

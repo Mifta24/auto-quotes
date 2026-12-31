@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "Life belongs to the living, and he who lives must be prepared for changes."  
-> — **Johann Wolfgang von Goethe**
+> "Too many of us are not living our dreams because we are living our fears."  
+> — **Les Brown**
 
 ---
 
-_Last updated: 30 December 2026 ⏳_
+_Last updated: 31 December 2026 ⏳_
