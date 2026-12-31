@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "We forge the chains we wear in life."  
-> — **Charles Dickens**
+> "No amount of regretting can change the past, and no amount of worrying can change the future."  
+> — **Roy T. Bennett**
 
 ---
 

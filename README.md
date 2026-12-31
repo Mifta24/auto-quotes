@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "You can never cross the ocean unless you have the courage to lose sight of the shore."  
-> — **Christopher Columbus**
+> "No amount of regretting can change the past, and no amount of worrying can change the future."  
+> — **Roy T. Bennett**
 
 ---
 
