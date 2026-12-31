@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "You can never cross the ocean unless you have the courage to lose sight of the shore."  
-> — **Christopher Columbus**
+> "We forge the chains we wear in life."  
+> — **Charles Dickens**
 
 ---
 
