@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "It is the power of the mind to be unconquerable."  
-> — **Seneca**
+> "You can never cross the ocean unless you have the courage to lose sight of the shore."  
+> — **Christopher Columbus**
 
 ---
 

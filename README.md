@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Too many of us are not living our dreams because we are living our fears."  
-> — **Les Brown**
+> "You can never cross the ocean unless you have the courage to lose sight of the shore."  
+> — **Christopher Columbus**
 
 ---
 
