@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Failure shows us the way — by showing us what isn't the way."  
-> — **Ryan Holiday**
+> "Manifest plainness, embrace simplicity, reduce selfishness, have few desires."  
+> — **Lao Tzu**
 
 ---
 
