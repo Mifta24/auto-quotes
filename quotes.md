@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "No amount of regretting can change the past, and no amount of worrying can change the future."  
-> — **Roy T. Bennett**
+> "No experience is a cause of success or failure. We do not suffer from the shock of our experiences, so-called trauma - but we make out of them just what suits our purposes."  
+> — **Alfred Adler**
 
 ---
 
-_Last updated: 31 December 2026 ⏳_
+_Last updated: 01 January 2027 ⏳_
