@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The heart that gives, gathers."  
-> — **Lao Tzu**
+> "It's your outlook on life that counts."  
+> — **Betty White**
 
 ---
 
