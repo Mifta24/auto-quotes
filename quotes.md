@@ -1,6 +1,6 @@
 # 📜 Daily Quote
 
-> "Manifest plainness, embrace simplicity, reduce selfishness, have few desires."  
+> "The heart that gives, gathers."  
 > — **Lao Tzu**
 
 ---

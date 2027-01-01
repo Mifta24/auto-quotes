@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Failure shows us the way — by showing us what isn't the way."  
-> — **Ryan Holiday**
+> "The heart that gives, gathers."  
+> — **Lao Tzu**
 
 ---
 
