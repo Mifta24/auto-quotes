@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "All problems are interpersonal relationship problems."  
-> — **Alfred Adler**
+> "Never whine, never complain, never try to justify yourself."  
+> — **Robert Greene**
 
 ---
 
