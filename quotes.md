@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "Boldness makes even the smallest animal dangerous."  
-> — **Robert Greene**
+> "All problems are interpersonal relationship problems."  
+> — **Alfred Adler**
 
 ---
 

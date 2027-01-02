@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The dream is free, but the hustle is sold separately."  
-> — **Steve Harvey**
+> "All problems are interpersonal relationship problems."  
+> — **Alfred Adler**
 
 ---
 
