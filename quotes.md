@@ -1,8 +1,8 @@
 # 📜 Daily Quote
 
-> "It's your outlook on life that counts."  
-> — **Betty White**
+> "The dream is free, but the hustle is sold separately."  
+> — **Steve Harvey**
 
 ---
 
-_Last updated: 01 January 2027 ⏳_
+_Last updated: 02 January 2027 ⏳_
