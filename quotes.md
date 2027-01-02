@@ -1,7 +1,7 @@
 # 📜 Daily Quote
 
-> "The dream is free, but the hustle is sold separately."  
-> — **Steve Harvey**
+> "Boldness makes even the smallest animal dangerous."  
+> — **Robert Greene**
 
 ---
 
